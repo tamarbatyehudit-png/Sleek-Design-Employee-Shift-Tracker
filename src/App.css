@@ -1,0 +1,4 @@
+/* App-wide overrides (Tailwind is loaded via index.css) */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
